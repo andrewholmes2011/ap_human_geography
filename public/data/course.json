@@ -1,0 +1,998 @@
+{
+  "units": [
+    {
+      "id": 1,
+      "title": "Thinking Geographically",
+      "weight": "8–10%",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Maps"
+        },
+        {
+          "id": "1.2",
+          "title": "Geographic Data"
+        },
+        {
+          "id": "1.3",
+          "title": "The Power of Geographic Data"
+        },
+        {
+          "id": "1.4",
+          "title": "Spatial Concepts"
+        },
+        {
+          "id": "1.5",
+          "title": "Human–Environmental Interaction"
+        },
+        {
+          "id": "1.6",
+          "title": "Scales of Analysis"
+        },
+        {
+          "id": "1.7",
+          "title": "Regional Analysis"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Population and Migration",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Population Distribution"
+        },
+        {
+          "id": "2.2",
+          "title": "Consequences of Population Distribution"
+        },
+        {
+          "id": "2.3",
+          "title": "Population Composition"
+        },
+        {
+          "id": "2.4",
+          "title": "Population Dynamics"
+        },
+        {
+          "id": "2.5",
+          "title": "The Demographic Transition Model"
+        },
+        {
+          "id": "2.6",
+          "title": "Malthusian Theory"
+        },
+        {
+          "id": "2.7",
+          "title": "Population Policies"
+        },
+        {
+          "id": "2.8",
+          "title": "Women and Demographic Change"
+        },
+        {
+          "id": "2.9",
+          "title": "Aging Populations"
+        },
+        {
+          "id": "2.10",
+          "title": "Causes of Migration"
+        },
+        {
+          "id": "2.11",
+          "title": "Forced and Voluntary Migration"
+        },
+        {
+          "id": "2.12",
+          "title": "Effects of Migration"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cultural Patterns",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Introduction to Culture"
+        },
+        {
+          "id": "3.2",
+          "title": "Cultural Landscapes"
+        },
+        {
+          "id": "3.3",
+          "title": "Cultural Patterns"
+        },
+        {
+          "id": "3.4",
+          "title": "Types of Diffusion"
+        },
+        {
+          "id": "3.5",
+          "title": "Historical Causes of Diffusion"
+        },
+        {
+          "id": "3.6",
+          "title": "Contemporary Causes of Diffusion"
+        },
+        {
+          "id": "3.7",
+          "title": "Diffusion of Religion and Language"
+        },
+        {
+          "id": "3.8",
+          "title": "Effects of Diffusion"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Political Patterns",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Political Geography"
+        },
+        {
+          "id": "4.2",
+          "title": "Political Processes"
+        },
+        {
+          "id": "4.3",
+          "title": "Political Power and Territoriality"
+        },
+        {
+          "id": "4.4",
+          "title": "Defining Boundaries"
+        },
+        {
+          "id": "4.5",
+          "title": "Function of Boundaries"
+        },
+        {
+          "id": "4.6",
+          "title": "Internal Boundaries"
+        },
+        {
+          "id": "4.7",
+          "title": "Forms of Governance"
+        },
+        {
+          "id": "4.8",
+          "title": "Defining Devolution"
+        },
+        {
+          "id": "4.9",
+          "title": "Challenges to Sovereignty"
+        },
+        {
+          "id": "4.10",
+          "title": "Centrifugal and Centripetal Forces"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Agriculture and Rural Land Use",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Introduction to Agriculture"
+        },
+        {
+          "id": "5.2",
+          "title": "Settlement Patterns and Survey Methods"
+        },
+        {
+          "id": "5.3",
+          "title": "Agricultural Origins and Diffusion"
+        },
+        {
+          "id": "5.4",
+          "title": "Second Agricultural Revolution"
+        },
+        {
+          "id": "5.5",
+          "title": "Green Revolution"
+        },
+        {
+          "id": "5.6",
+          "title": "Agricultural Production Regions"
+        },
+        {
+          "id": "5.7",
+          "title": "Spatial Organization of Agriculture"
+        },
+        {
+          "id": "5.8",
+          "title": "Von Thünen Model"
+        },
+        {
+          "id": "5.9",
+          "title": "Global System of Agriculture"
+        },
+        {
+          "id": "5.10",
+          "title": "Consequences of Agricultural Practices"
+        },
+        {
+          "id": "5.11",
+          "title": "Challenges of Contemporary Agriculture"
+        },
+        {
+          "id": "5.12",
+          "title": "Women in Agriculture"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cities and Urban Land Use",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Origin and Influences of Urbanization"
+        },
+        {
+          "id": "6.2",
+          "title": "Cities Across the World"
+        },
+        {
+          "id": "6.3",
+          "title": "Cities and Globalization"
+        },
+        {
+          "id": "6.4",
+          "title": "Size and Distribution of Cities"
+        },
+        {
+          "id": "6.5",
+          "title": "Internal Structure of Cities"
+        },
+        {
+          "id": "6.6",
+          "title": "Density and Land Use"
+        },
+        {
+          "id": "6.7",
+          "title": "Infrastructure"
+        },
+        {
+          "id": "6.8",
+          "title": "Urban Sustainability"
+        },
+        {
+          "id": "6.9",
+          "title": "Urban Data"
+        },
+        {
+          "id": "6.10",
+          "title": "Challenges of Urban Changes"
+        },
+        {
+          "id": "6.11",
+          "title": "Challenges of Urban Sustainability"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Industrial and Economic Development",
+      "weight": "12–17%",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Industrial Revolution"
+        },
+        {
+          "id": "7.2",
+          "title": "Economic Sectors and Patterns"
+        },
+        {
+          "id": "7.3",
+          "title": "Measures of Development"
+        },
+        {
+          "id": "7.4",
+          "title": "Women and Economic Development"
+        },
+        {
+          "id": "7.5",
+          "title": "Theories of Development"
+        },
+        {
+          "id": "7.6",
+          "title": "Trade and the World Economy"
+        },
+        {
+          "id": "7.7",
+          "title": "Changes in the World Economy"
+        },
+        {
+          "id": "7.8",
+          "title": "Sustainable Development"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "1.1",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Maps",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.2",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Geographic Data",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.3",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "The Power of Geographic Data",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.4",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Spatial Concepts",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.5",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Human–Environmental Interaction",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.6",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Scales of Analysis",
+      "weight": "8–10%"
+    },
+    {
+      "id": "1.7",
+      "unit": 1,
+      "unitTitle": "Thinking Geographically",
+      "title": "Regional Analysis",
+      "weight": "8–10%"
+    },
+    {
+      "id": "2.1",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Population Distribution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.2",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Consequences of Population Distribution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.3",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Population Composition",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.4",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Population Dynamics",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.5",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "The Demographic Transition Model",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.6",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Malthusian Theory",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.7",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Population Policies",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.8",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Women and Demographic Change",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.9",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Aging Populations",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.10",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Causes of Migration",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.11",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Forced and Voluntary Migration",
+      "weight": "12–17%"
+    },
+    {
+      "id": "2.12",
+      "unit": 2,
+      "unitTitle": "Population and Migration",
+      "title": "Effects of Migration",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.1",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Introduction to Culture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.2",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Cultural Landscapes",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.3",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Cultural Patterns",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.4",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Types of Diffusion",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.5",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Historical Causes of Diffusion",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.6",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Contemporary Causes of Diffusion",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.7",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Diffusion of Religion and Language",
+      "weight": "12–17%"
+    },
+    {
+      "id": "3.8",
+      "unit": 3,
+      "unitTitle": "Cultural Patterns",
+      "title": "Effects of Diffusion",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.1",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Political Geography",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.2",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Political Processes",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.3",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Political Power and Territoriality",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.4",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Defining Boundaries",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.5",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Function of Boundaries",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.6",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Internal Boundaries",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.7",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Forms of Governance",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.8",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Defining Devolution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.9",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Challenges to Sovereignty",
+      "weight": "12–17%"
+    },
+    {
+      "id": "4.10",
+      "unit": 4,
+      "unitTitle": "Political Patterns",
+      "title": "Centrifugal and Centripetal Forces",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.1",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Introduction to Agriculture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.2",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Settlement Patterns and Survey Methods",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.3",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Agricultural Origins and Diffusion",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.4",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Second Agricultural Revolution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.5",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Green Revolution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.6",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Agricultural Production Regions",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.7",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Spatial Organization of Agriculture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.8",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Von Thünen Model",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.9",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Global System of Agriculture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.10",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Consequences of Agricultural Practices",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.11",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Challenges of Contemporary Agriculture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "5.12",
+      "unit": 5,
+      "unitTitle": "Agriculture and Rural Land Use",
+      "title": "Women in Agriculture",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.1",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Origin and Influences of Urbanization",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.2",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Cities Across the World",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.3",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Cities and Globalization",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.4",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Size and Distribution of Cities",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.5",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Internal Structure of Cities",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.6",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Density and Land Use",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.7",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Infrastructure",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.8",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Urban Sustainability",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.9",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Urban Data",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.10",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Challenges of Urban Changes",
+      "weight": "12–17%"
+    },
+    {
+      "id": "6.11",
+      "unit": 6,
+      "unitTitle": "Cities and Urban Land Use",
+      "title": "Challenges of Urban Sustainability",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.1",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Industrial Revolution",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.2",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Economic Sectors and Patterns",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.3",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Measures of Development",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.4",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Women and Economic Development",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.5",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Theories of Development",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.6",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Trade and the World Economy",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.7",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Changes in the World Economy",
+      "weight": "12–17%"
+    },
+    {
+      "id": "7.8",
+      "unit": 7,
+      "unitTitle": "Industrial and Economic Development",
+      "title": "Sustainable Development",
+      "weight": "12–17%"
+    }
+  ],
+  "lessons": {
+    "1.1": {
+      "status": "complete",
+      "goal": "Explain how reference and thematic maps communicate geographic information, and identify spatial patterns shown on maps.",
+      "lesson": [
+        [
+          "Why maps matter",
+          "A map represents all or part of Earth's surface. Geographers use maps to organize information by location and investigate why phenomena occur where they do. A map is a designed representation: its purpose, scale, projection, symbols, and data choices influence what readers notice."
+        ],
+        [
+          "Reference and thematic maps",
+          "A reference map emphasizes the location of places and features. Road, political, and physical maps are common examples. A thematic map emphasizes the geographic distribution of a subject, such as population density, language, rainfall, or election results."
+        ],
+        [
+          "Spatial patterns",
+          "A spatial distribution describes how something is arranged across space. Clustered features concentrate near one another; dispersed features are spread apart; linear features follow a corridor such as a river or highway. Absolute distance is measured; relative distance reflects time, cost, or effort."
+        ],
+        [
+          "Scale and projection",
+          "Map scale relates distance on a map to distance on the ground. Large-scale maps show smaller areas in greater detail; small-scale maps show larger areas in less detail. A map projection transfers Earth's curved surface to a flat map, inevitably distorting at least one property: area, shape, distance, or direction."
+        ],
+        [
+          "Choose and read maps critically",
+          "Choose a map based on the question. Use reference maps to locate features and thematic maps to examine a variable. Read the legend, units, scale, date, and source before making a claim. For example, a choropleth map may shade counties by population density; the legend explains what each shade means."
+        ]
+      ],
+      "vocab": [
+        [
+          "Reference map",
+          "A map designed mainly to show where places and geographic features are located.",
+          "A road map showing highways and cities."
+        ],
+        [
+          "Thematic map",
+          "A map designed to show the spatial pattern of a particular subject or variable.",
+          "A map shading states by median age."
+        ],
+        [
+          "Map scale",
+          "The relationship between map distance and corresponding ground distance.",
+          "One centimeter representing ten kilometers."
+        ],
+        [
+          "Map projection",
+          "A method for representing Earth's curved surface on a flat map.",
+          "A world map using the Robinson projection."
+        ],
+        [
+          "Distortion",
+          "A change in area, shape, distance, or direction when a curved surface is flattened.",
+          "A projection enlarging high-latitude land areas."
+        ],
+        [
+          "Spatial distribution",
+          "The arrangement of a phenomenon across Earth's surface.",
+          "The locations of major cities."
+        ],
+        [
+          "Clustered pattern",
+          "A distribution in which features are concentrated near one another.",
+          "Stores concentrated downtown."
+        ],
+        [
+          "Dispersed pattern",
+          "A distribution in which features are spread relatively far apart.",
+          "Homes spread across rural farmland."
+        ],
+        [
+          "Linear pattern",
+          "A distribution arranged along a line or corridor.",
+          "Settlements following a river valley."
+        ],
+        [
+          "Absolute distance",
+          "A measured distance expressed in standard units.",
+          "A town is 12 kilometers from a city."
+        ],
+        [
+          "Relative distance",
+          "Distance understood through time, cost, or effort.",
+          "A 20-minute trip may feel closer than a 10-kilometer trip in traffic."
+        ]
+      ],
+      "mistake": "Do not assume every world map shows area accurately. Every projection involves trade-offs; match the map's strengths to the question.",
+      "notes": [
+        "A ______ map mainly locates places and features.",
+        "A ______ map emphasizes one subject or variable.",
+        "Map scale links map distance to ______ distance.",
+        "A projection can distort area, shape, distance, or ______.",
+        "A clustered pattern means features are concentrated ______ one another."
+      ],
+      "questions": [
+        [
+          "Which map is most useful for finding highways, rivers, and towns?",
+          "Reference map",
+          [
+            "Thematic map",
+            "Cartogram",
+            "Choropleth map"
+          ],
+          "A reference map is designed to show the locations of places and geographic features."
+        ],
+        [
+          "A map shades counties by the percentage of residents over age 65. What type is it?",
+          "Thematic map",
+          [
+            "Reference map",
+            "Navigation chart",
+            "Topographic profile"
+          ],
+          "It communicates the spatial pattern of one subject: the share of older residents."
+        ],
+        [
+          "A scale of 1:100,000 means what?",
+          "One unit on the map represents 100,000 of the same units on the ground.",
+          [
+            "The map covers exactly 100,000 square kilometers.",
+            "The map has 100,000 symbols.",
+            "The map must be a world map."
+          ],
+          "A representative fraction compares map distance with ground distance using the same units."
+        ],
+        [
+          "A projection preserves direction but enlarges areas near the poles. What concept is shown?",
+          "Map distortion",
+          [
+            "Absolute distance",
+            "Site",
+            "Regionalization"
+          ],
+          "Flattening a curved surface requires distortion; projections preserve some properties at the expense of others."
+        ],
+        [
+          "Homes are spread far apart across a rural landscape. Which pattern is present?",
+          "Dispersed",
+          [
+            "Clustered",
+            "Linear",
+            "Concentric"
+          ],
+          "A dispersed distribution has features spread apart."
+        ]
+      ],
+      "frq": {
+        "prompt": "A city government uses a thematic map showing neighborhood-level access to public parks. (A) Identify the type of map. (B) Explain how it could help officials make a geographic decision. (C) Explain one limitation officials should consider.",
+        "rubric": [
+          "1 point: identifies a thematic map.",
+          "1 point: explains a relevant spatial decision, such as prioritizing park investment in underserved neighborhoods.",
+          "1 point: explains a limitation, such as outdated data, neighborhood averages hiding local differences, or unclear measurement methods."
+        ]
+      },
+      "slides": [
+        [
+          "Maps answer geographic questions",
+          "Maps organize information by location.",
+          "Introduce the question: why is something located where it is? Explain that maps reveal patterns and relationships, but are designed representations rather than perfect copies of Earth."
+        ],
+        [
+          "Reference maps",
+          "Show where places and features are.",
+          "Contrast road and political maps. Explain that reference maps prioritize location and orientation."
+        ],
+        [
+          "Thematic maps",
+          "Show the pattern of a subject or variable.",
+          "Use a hypothetical county-level population-density map. Read the legend and explain that colors represent data categories."
+        ],
+        [
+          "Spatial distributions",
+          "Clustered, dispersed, and linear patterns.",
+          "Define each pattern and give examples: downtown shops, rural homes, and settlements along a river."
+        ],
+        [
+          "Distance and scale",
+          "Absolute distance is measured; relative distance reflects time, cost, or effort.",
+          "Compare measured distance with travel time. Define map scale as map distance compared with ground distance."
+        ],
+        [
+          "Projections and distortion",
+          "Flat maps always involve trade-offs.",
+          "Explain that projections preserve selected properties but cannot preserve everything."
+        ],
+        [
+          "Read maps critically",
+          "Check legend, units, scale, date, and source.",
+          "Model a quick map-reading routine. Explain how old data or an unclear legend weakens conclusions."
+        ],
+        [
+          "Check your understanding",
+          "Choose the map that fits the question.",
+          "Review reference and thematic maps, spatial patterns, scale, and distortion."
+        ]
+      ]
+    }
+  }
+}
